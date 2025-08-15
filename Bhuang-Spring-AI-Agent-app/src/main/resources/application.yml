@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: Bhuang-Spring-AI-Agent-app
+  profiles:
+    active: dev
